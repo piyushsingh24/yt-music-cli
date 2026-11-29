@@ -1,0 +1,35 @@
+{
+  "name": "yt-music-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Terminal YouTube / YouTube Music player powered by yt-dlp and mpv JSON IPC",
+  "type": "module",
+  "bin": {
+    "ytm": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "vitest run tests/integration"
+  },
+  "dependencies": {
+    "7zip-bin": "5.2.0",
+    "commander": "12.1.0",
+    "ink": "5.2.1",
+    "react": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "@types/react": "18.3.32",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "2.1.9"
+  }
+}
