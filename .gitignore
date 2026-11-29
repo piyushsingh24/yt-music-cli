@@ -3,5 +3,7 @@ dist/
 bin/
 *.log
 .env
+.env.*
+*.tgz
 .DS_Store
 coverage/

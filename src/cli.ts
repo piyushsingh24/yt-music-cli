@@ -85,7 +85,7 @@ export async function runCli(argv: readonly string[]): Promise<number> {
   const program = new Command();
 
   program
-    .name('ytm')
+    .name('ytplay')
     .description('Terminal YouTube / YouTube Music player backed by yt-dlp and mpv')
     .version(VERSION)
     .option('--bin-dir <dir>', 'Directory for downloaded binaries (default: ./bin)')

@@ -1,23 +1,50 @@
 {
-  "name": "yt-music-cli",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Terminal YouTube / YouTube Music player powered by yt-dlp and mpv JSON IPC",
-  "type": "module",
-  "bin": {
-    "ytm": "dist/index.js"
+  "name": "@piyushsingh27/ytplay-cli",
+  "version": "1.0.0",
+  "description": "Terminal YouTube and YouTube Music player powered by yt-dlp and mpv JSON IPC",
+  "keywords": [
+    "youtube",
+    "youtube-music",
+    "yt-dlp",
+    "mpv",
+    "cli",
+    "tui",
+    "terminal",
+    "music-player"
+  ],
+  "author": "piyush singh <piyushsingh2706@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/piyushsingh27/ytplay-cli.git"
   },
+  "homepage": "https://github.com/piyushsingh27/ytplay-cli#readme",
+  "bugs": {
+    "url": "https://github.com/piyushsingh27/ytplay-cli/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "ytplay": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
-    "node": ">=20"
+    "node": ">=20.0.0"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json && node scripts/fix-bin.js",
     "dev": "tsx src/index.ts",
     "start": "node dist/index.js",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:integration": "vitest run tests/integration"
+    "test:integration": "vitest run tests/integration",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
   },
   "dependencies": {
     "7zip-bin": "5.2.0",

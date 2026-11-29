@@ -281,7 +281,7 @@ export class BinaryManager {
     if (!this.allowDownload) {
       throw new BootstrapError(
         'yt-dlp was not found.',
-        'Install yt-dlp and add it to PATH, or run "ytm bootstrap" with network access.',
+        'Install yt-dlp and add it to PATH, or run "ytplay bootstrap" with network access.',
       );
     }
 
@@ -511,7 +511,7 @@ export class BinaryManager {
     if (!this.allowDownload) {
       throw new BootstrapError(
         'mpv was not found.',
-        'Install mpv and add it to PATH, or run "ytm bootstrap" with network access.',
+        'Install mpv and add it to PATH, or run "ytplay bootstrap" with network access.',
       );
     }
 

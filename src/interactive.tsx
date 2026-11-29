@@ -7,7 +7,7 @@ import type { AppConfig } from './types.js';
 export async function runInteractive(config: AppConfig): Promise<number> {
   if (!process.stdin.isTTY || !process.stdout.isTTY) {
     process.stderr.write(
-      'Interactive mode requires a TTY. Use "ytm search <query>" or "ytm play <target>".\n',
+      'Interactive mode requires a TTY. Use "ytplay search <query>" or "ytplay play <target>".\n',
     );
     return 1;
   }
